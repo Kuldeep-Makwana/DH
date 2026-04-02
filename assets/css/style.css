@@ -1,0 +1,67 @@
+
+ /* --- Reset & Fonts --- */
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+    body{background:#fafafa;color:#333;}
+
+    /* --- Header --- */
+    header{display:flex;justify-content:space-between;align-items:center;padding:15px 5%;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,0.1);position:sticky;top:0;z-index:1000;}
+    header .logo{font-size:1.5rem;font-weight:bold;color:#222;}
+    header nav ul{display:flex;gap:20px;list-style:none;}
+    header nav ul li a{text-decoration:none;color:#333;font-weight:500;}
+    header nav ul li a:hover{color:#ff6600;}
+    .search-bar input{padding:5px 10px;border:1px solid #ccc;border-radius:4px;}
+    .icons{display:flex;gap:15px;align-items:center;}
+    .icons span{cursor:pointer;}
+
+    /* --- Hero Banner --- */
+    .hero{height:70vh;background:url('https://images.unsplash.com/photo-1504203700686-0f42883385d2?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;display:flex;justify-content:center;align-items:center;text-align:center;color:#fff;position:relative;}
+    .hero::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);}
+    .hero-content{position:relative;z-index:1;}
+    .hero-content h1{font-size:3rem;margin-bottom:10px;}
+    .hero-content p{margin-bottom:20px;}
+    .hero-content button{padding:10px 20px;background:#ff6600;color:#fff;border:none;border-radius:5px;cursor:pointer;font-size:1rem;}
+    .hero-content button:hover{background:#e65c00;}
+
+/* --- Header Icons --- */
+.icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.icons a {
+  font-size: 1.2rem;
+  color: #333;
+  text-decoration: none;
+}
+
+.icons a:hover {
+  color: #ff6600;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.search-bar button {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-left: none;
+  background: #ff6600;
+  color: #fff;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #e65c00;
+}

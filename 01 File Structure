@@ -1,0 +1,40 @@
+dealhut/
+│── config.php          # Database connection
+│── index.php           # Home page
+│── product.php         # Single product details
+│── cart.php            # Shopping cart
+│── checkout.php        # Checkout page
+│── login.php           # Login page
+│── register.php        # Signup page
+│── search.php          # Product search
+│── wishlist.php        # Wishlist page
+│── reviews.php         # Product reviews page
+│── logout.php          # Logout action
+│
+├── assets/             # Static files
+│   ├── css/            # Stylesheets
+│   │    └── style.css
+│   ├── js/             # JavaScript
+│   │    └── script.js
+│   ├── images/         # General images (logo, banners, icons)
+│   └── uploads/        # Product images uploaded by admin
+│
+├── includes/           # Reusable PHP components
+│   ├── header.php      # Common header (nav, logo, links)
+│   ├── footer.php      # Common footer
+│   ├── functions.php   # Helper functions (e.g., add to cart, auth check)
+│   └── session.php     # Session start & security checks
+│
+├── user/               # User account pages
+│   ├── profile.php     # User profile
+│   ├── orders.php      # My orders
+│   └── settings.php    # Account settings
+│
+└── admin/              # Admin panel
+    ├── login.php       # Admin login
+    ├── dashboard.php   # Admin dashboard
+    ├── add-product.php # Add new product
+    ├── manage-products.php # View/update/delete products
+    ├── manage-users.php    # Manage users
+    ├── manage-orders.php   # Manage orders
+    └── logout.php      # Admin logout
